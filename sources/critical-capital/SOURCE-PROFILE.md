@@ -10,8 +10,8 @@ file is everything true of Critical Capital specifically.
 Critical Capital is a podcast about the money behind energy and physical
 infrastructure, hosted by **Alfred Johnson**, co-founder and CEO of Crux, a
 capital platform for clean-economy financing. It is a co-production of Crux and
-Latitude Studios, which also publishes Catalyst. Episodes are a single long
-interview with one guest.
+Latitude Studios, which also publishes Catalyst. Episodes are usually a single
+long interview with one guest.
 
 The archive here holds 13 transcripts spanning 2026-04 to 2026-10, plus one
 trailer with no transcript. Episodes run 4,400 to 7,400 words, noticeably
@@ -27,11 +27,17 @@ episodes as show-notes pages with no transcript text at all. Crux publishes
 every episode in full at crux.com/critical-capital, so that is the source of
 record. `source.json` explains the scraping consequences.
 
-**Format.** Every episode opens the same way: a short clip of the guest, then a
-host monologue stating the episode's premise, then a second guest clip, then
-"This is Critical Capital. I'm Alfred Johnson, the CEO of Crux," then a factual
-introduction of the guest, then the interview. It closes with a one-sentence
-host sign-off and spoken credits.
+**Format.** Episodes typically open the same way: a short clip of the guest,
+then a host monologue stating the episode's premise, then a second guest clip,
+then "This is Critical Capital. I'm Alfred Johnson, the CEO of Crux," then a
+factual introduction of the guest, then the interview. They close with a
+one-sentence host sign-off and spoken credits.
+
+**The format is a habit, not a rule.** This profile describes the usual
+episode, and now and then one departs from it, for example with a guest host
+standing in for Johnson. When that happens, apply what follows in spirit to
+whoever fills each role, rather than looking for a rule that names the
+exception.
 
 ---
 
@@ -75,19 +81,20 @@ Triggers for a `disclosure:` field, both narrow:
   - `2026-09-15` Base Power. Johnson states Crux has handled Base's tax credit
     sales since the company's early days, and closes by calling himself Zach
     Dell's partner at Crux.
-- Johnson otherwise states a financial interest in the specific subject.
+- Johnson, or anyone else on air speaking for Crux, otherwise states a
+  financial interest in the specific subject.
 
 Not triggers:
 
 - **His standard self-identification**, "I'm Alfred Johnson, the CEO of Crux,
-  the capital platform for the clean economy." It opens every episode. It is
-  boilerplate, not an interest in the guest.
+  the capital platform for the clean economy." It opens each episode he hosts.
+  It is boilerplate, not an interest in the guest.
 - **The spoken credits**, which thank "the excellent team at Crux" every week.
 - A guest praising Crux in passing. In `2026-06-23` the guest says he imagines
   Crux has good market intelligence. That is a compliment, not a relationship.
-- The guest's own commercial stake in their argument. That is not a disclosure,
-  it is the premise of the show. It belongs in `guest:` and, where it bears on
-  a claim, in "Where it's contested."
+- An outside guest's own commercial stake in their argument. That is not a
+  disclosure, it is the premise of the show. It belongs in `guest:` and, where
+  it bears on a claim, in "Where it's contested."
 
 Record a disclosure as a plain factual field plus at most one measured line.
 Do not editorialize and do not frame the episode as untrustworthy.
