@@ -1,6 +1,6 @@
 # Note specification
 
-**Version 1.6**
+**Version 1.7**
 
 You are writing a single `note.md` for a single item, from its source
 document. Read this whole file before starting. Reference examples are
@@ -557,7 +557,7 @@ techno-economic-analysis venture-and-finance china
 geopolitics           defense-energy        backup-power
 robotics              materials-discovery   quantum-computing
 weather-and-forecasting  ai-applications     oil-markets
-fuel-cells
+fuel-cells            cybersecurity
 ```
 
 One distinction in that list is easy to get wrong and matters a great deal to
