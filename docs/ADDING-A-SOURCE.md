@@ -39,10 +39,10 @@ configuration.
 **The network that publishes a show does not necessarily publish its
 transcripts.** Critical Capital is a Latitude Media show, and the obvious move
 was to point the scraper at the Latitude sitemap that already works for
-Catalyst. Latitude carried 2 of that show's 12 episodes, both show-notes pages
-with no transcript text at all. The transcripts live on the co-producer's site,
-on a different CMS, with different markup, a different date format and a
-different pagination scheme.
+Catalyst. When the show was added, Latitude carried 2 of its 12 episodes, both
+show-notes pages with no transcript text at all. The transcripts live on the
+co-producer's site, on a different CMS, with different markup, a different
+date format and a different pagination scheme.
 
 So: pick two or three episodes, open the pages a listener would actually land
 on, and confirm a full transcript is there. Then find the place that lists every
@@ -190,8 +190,8 @@ Then actually read two or three documents.
   ends a guest section, so a loose pattern would delete the one signal that
   says whose words the preceding page was.
 - **The length distribution**, because it decides whether the note band will
-  fit. Steel For Fuel runs 248 to 11,869 words, which is why essay notes are
-  sized against their source.
+  fit. Steel For Fuel's posts run from a few hundred words to more than ten
+  thousand, which is why essay notes are sized against their source.
 
 ### For both
 
@@ -214,7 +214,10 @@ folder names and note titles unless `title_suffix` catches every variant.
 `SOURCE-PROFILE.md` is read by every agent that writes a note for this source,
 so it is doing real work. Cover:
 
-- What the show is, who hosts it, and its usual format.
+- What the show is, who hosts it, and its usual format. Describe the source,
+  not the archive's current size: a count of episodes or a date range that
+  ends today is out of date by the next release, and `python run.py stats`
+  already has the live numbers.
 - **Disclosure norms.** Does the host have investing relationships with guests?
   Is it disclosed on air? What is boilerplate self-identification rather than an
   interest in the guest? Be specific about what triggers a `disclosure:` field

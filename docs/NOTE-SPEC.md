@@ -316,7 +316,7 @@ is not a speaker and takes no position in the conversation.
 **Essays differ in one way that matters.** A podcast disclosure is usually an
 event: something the host says on air about this guest, in this episode. An
 essayist's position is instead a standing fact that is true of every post they
-write, and repeating it in all 56 notes as though it were news would be both
+write, and repeating it in every note as though it were news would be both
 noise and, by the fifth time, faintly accusatory.
 
 So for an essay, the standing affiliation belongs in the source profile and in
@@ -426,9 +426,9 @@ direction.
 Applies when your source has `content_type: "podcast"`. The document is
 `transcript.md`.
 
-**Length of the source.** Transcripts run 3,000 to 10,000 words, several times
-the length of the note, so the 1,300 to 1,900 word target and the validator's
-900 to 2,000 band both apply as written.
+**Length of the source.** Transcripts typically run to thousands of words,
+several times the length of the note, so the 1,300 to 1,900 word target and the
+validator's 900 to 2,000 band both apply as written.
 
 **Do not write the note from the show notes.** The document carries a "Show
 notes" section above the transcript. It is marketing copy, it is sometimes
@@ -456,10 +456,10 @@ already edited, already compressed, and already argued in the author's own
 preferred order, which means there is far less slack in it. Four things follow.
 
 **1. Length scales with the source.** Essays vary enormously: in this archive
-they run from 248 words to nearly 12,000. The fixed 1,300 to 1,900 target does
-not survive that range, so for essays the validator computes the band from the
-document's own word count: a note runs between a fifth and two thirds of its
-source, bounded by the usual 900 to 2,000.
+they run from a few hundred words to more than ten thousand. The fixed 1,300 to
+1,900 target does not survive that range, so for essays the validator computes
+the band from the document's own word count: a note runs between a fifth and
+two thirds of its source, bounded by the usual 900 to 2,000.
 
 Two thirds rather than a half because a note has fixed overhead. Seven sections
 and an attribution on every claim cost about the same whatever the source
@@ -532,7 +532,7 @@ for the last three.
 ## Controlled vocabulary for `threads`
 
 Use only these tags. They exist so the synthesis layer can group episodes, and a
-vocabulary that fragments across 120 notes is useless.
+vocabulary that fragments across the archive is useless.
 
 ```
 ai-compute            data-center-power     load-growth
