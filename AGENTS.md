@@ -145,6 +145,28 @@ short essays, where the honest answer is a short note.
 
 ---
 
+## Numbers in the docs
+
+Durable documents describe what the archive is, not how big it currently is.
+That covers the README, the spec, the files in `docs/`, the source profiles and
+the repository's description on GitHub. A count of notes, episodes, posts or
+words, or a date range ending at the latest item, is out of date at the next
+release. Live numbers come from `python run.py stats` and the reading site,
+which compute them every time.
+
+Two kinds of number are fine, because neither goes stale:
+
+- **Rules and thresholds**, such as the 2,000-word warning or three items per
+  agent.
+- **Dated history**, such as "a verification pass over 24 notes found roughly
+  100 corrections." Make sure it reads as something that happened, not as the
+  current state.
+
+If you are about to write "the archive holds N," describe what it holds
+instead.
+
+---
+
 ## Working in parallel
 
 Notes are independent by design, so several agents can write them at once

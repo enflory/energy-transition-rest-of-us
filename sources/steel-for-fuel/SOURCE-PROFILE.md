@@ -22,16 +22,15 @@ The title is explained on the same page: "Steel For Fuel" is displacing fossil
 fuel emissions with the steel in wind turbine towers, solar panels, nuclear
 reactors and other lower-carbon generation.
 
-The archive here holds **57 essays spanning 2023-03-31 to 2026-09-29**, plus
-one placeholder page with no essay. Cadence is irregular and roughly monthly:
-12 posts in 2023, 19 in 2024, 16 in 2025 and 10 through late September 2026.
-Nothing is paywalled; the publication has payments disabled entirely.
+The archive here starts with the first post, on **2023-03-31**; one placeholder
+page has no essay. Cadence is irregular and roughly monthly. Nothing is
+paywalled; the publication has payments disabled entirely.
 
-**Length varies more than anything else in this repository.** Posts run from
-248 words to 11,869, with a median of 2,352 and a total of about 163,000.
-Eleven are under 900 words. This is why essay notes are sized against their
-source rather than against a fixed target, and why a short note here is a
-correct note rather than a lazy one. See the spec.
+**Length varies more than anything else in this repository.** Posts run from a
+few hundred words to more than ten thousand, and a fair number are shorter
+than the 900-word floor a podcast note would get. This is why essay notes are
+sized against their source rather than against a fixed target, and why a short
+note here is a correct note rather than a lazy one. See the spec.
 
 **Format.** Continuous prose, usually without subheadings; where they appear
 they are rendered `####` or `#####`. Long posts sometimes carry numbered
@@ -77,7 +76,7 @@ is normal, he is consistently open about it, and it is not a red flag.** He
 names the relationship inline and unprompted: "Heron is a portfolio company at
 Energy Impact Partners, where I work," "at my firm, Energy Impact Partners,
 we've invested in one such set of solutions." Energy Impact Partners is named
-in 35 of the 56 posts, and about 30 carry an explicit portfolio or investor
+in most posts, and about half carry an explicit portfolio or investor
 statement.
 
 Because it is true of every post, **the standing affiliation does not belong in
@@ -127,7 +126,7 @@ Not triggers:
   is a subscribe pitch, because it is the only thing marking where a guest's
   voice ends. Where you see it, everything above it back to the previous
   handover is someone else.
-- **He quotes himself.** Ten posts contain block quotes, and the quoted
+- **He quotes himself.** Where a post contains block quotes, the quoted
   material is often his own earlier writing, which the surrounding prose then
   updates or walks back. `2026-09-21` quotes his 2024 post and his own post
   from six weeks earlier. Attribute quoted text to the earlier piece and the
@@ -136,9 +135,9 @@ Not triggers:
     of his own `2025-07-16` post. The duplicate checker flags the pair at 28%
     overlap. It is self-quotation, not a republication, and both notes should
     be written.
-- **Figures carry real argument, and half of them are bare.** There are 535
-  figures across 57 posts, and only 272 carry a caption; the rest render as
-  `[FIGURE: no caption in source]` with a URL. Some posts are chart-led: one
+- **Figures carry real argument, and about half of them are bare.** A figure
+  without a caption renders as `[FIGURE: no caption in source]` with a URL.
+  Some posts are chart-led: one
   has 40 figures against 128 paragraphs. Where the prose says "here's the
   index" or "as you can see above" and the number is only in the image, say in
   the note that the evidence sits in a figure. Do not infer it.

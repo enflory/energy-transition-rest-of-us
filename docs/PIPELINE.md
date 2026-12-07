@@ -112,10 +112,10 @@ the episodes, what the title suffix is, where the date is and in what format,
 and which region of the page holds the content. No code is show-aware.
 
 **Three states, not two.** A URL is one of: never seen; seen but the publisher
-ships no document for it; or scraped. That middle state is real, and on
-Catalyst it covers 21 of 147 pages, which publish show notes only. On Steel For
-Fuel it covers exactly one, the placeholder page a Substack carries before its
-first real post. Without the distinction they reappear as pending work on every
+ships no document for it; or scraped. That middle state is real: on Catalyst
+it covers a steady minority of pages, which publish show notes only. On Steel
+For Fuel it covers the placeholder page a Substack carries before its first
+real post. Without the distinction they reappear as pending work on every
 run forever. The manifest is what carries it, which is why the manifest is
 committed and the documents are not.
 
@@ -170,10 +170,11 @@ edited. Keep this list minimal: a correction edits the source text, so it should
 only ever cover a demonstrated, repeated publisher error, never a judgment call.
 
 **A sitemap that is complete today is still not a contract.** Steel For Fuel's
-listed all 57 posts, which is unusual, and it is still read alongside the
-publication's JSON archive endpoint for the newest twelve. That endpoint has a
-trap worth recording: requesting more than 30 at a time returns 30 and then an
-empty page, so a paging loop stops early and reports 30 of 57 with no error.
+listed every post when the source was added, which is unusual, and it is still
+read alongside the publication's JSON archive endpoint for the newest twelve.
+That endpoint has a trap worth recording: requesting more than 30 at a time
+returns 30 and then an empty page, so a paging loop stops early. At the time it
+reported 30 of 57 posts with no error.
 Bulk discovery uses the sitemap; the endpoint is only the freshness check.
 
 **The manifest merges rather than overwrites.** A partial run must not drop
@@ -247,9 +248,9 @@ worse than useless for a while:
 
 **The length rule is scaled for essays, and the scaling was itself wrong once.**
 Transcripts are always several times longer than their notes, so a fixed band
-works. Essays are not: eleven Steel For Fuel posts are shorter than the 900-word
-floor. The band is therefore computed from the document, and a note that has
-outgrown its source is an error rather than a warning.
+works. Essays are not: a fair number of Steel For Fuel posts are shorter than
+the 900-word floor. The band is therefore computed from the document, and a
+note that has outgrown its source is an error rather than a warning.
 
 The first version set the ceiling at half the source, which sounded principled
 and rejected a hand-written reference note at 55%. Checking it against the
@@ -292,16 +293,16 @@ frontmatter revealed it.
 An earlier version of that script sampled shingles to build candidate pairs
 before comparing, and missed that genuine pair because the sampled collisions
 landed just under its cutoff. It now compares exactly, which takes about a
-second for 125 transcripts. A correctness check that sometimes misses is worse
-than no check.
+second for a whole source's transcripts. A correctness check that sometimes
+misses is worse than no check.
 
 ---
 
 ## Design principles
 
 **The specification is the load-bearing artifact.** Agents are capable and
-inconsistent. A precise, testable spec is what makes 125 notes read as though
-one person wrote them. When note quality drifts, fix the spec, not the note.
+inconsistent. A precise, testable spec is what makes notes written by many
+agents read as though one person wrote them. When note quality drifts, fix the spec, not the note.
 
 **Put guidance where the decision happens.** Agents read the spec once at the
 start and the validator's output at the moment they act. The word-count warning

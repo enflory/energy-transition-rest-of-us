@@ -36,23 +36,25 @@ specification that makes the failure modes explicit and testable.
 
 ## What is in it
 
-As of 2026-10-01:
+The aim is one note for every episode or post that has a published transcript
+or text:
 
-| | Catalyst | Critical Capital | Steel For Fuel | Total |
-|---|---|---|---|---|
-| Content type | podcast | podcast | essay | |
-| Items with notes | 126 | 13 | 57 | **196** |
-| Items awaiting notes | 0 | 0 | 0 | **0** |
-| Note text | ~256,000 words | ~29,000 words | ~80,000 words | **~365,000 words** |
-| Median note | 1,998 words | 2,226 words | 1,620 words | |
-| Span | 2022-11 to 2026-09 | 2026-04 to 2026-10 | 2023-03 to 2026-09 | |
+| Source | Type | What it is | Notes from |
+|---|---|---|---|
+| **Catalyst with Shayle Kann** (Latitude Media) | podcast | An investor interviewing analysts and researchers, usually around one central question, and pushing back on their answers | 2022-11 |
+| **Critical Capital** (Crux and Latitude Studios) | podcast | Conversations about the money behind energy and infrastructure, usually with founders and investors about what they build or fund | 2026-04 |
+| **Steel For Fuel** (Andy Lubershane) | essay | An energy-transition investor's own written arguments, with no interlocutor | 2023-03 |
 
-Every transcript and essay the publishers have released has a note. Note lengths are not comparable across content types, because essay notes
-are sized against their source: Steel For Fuel's range from about 400 to 2,500
-words.
+The two content types produce different kinds of note. A podcast note keeps
+the host's framing apart from what the guest actually said; an essay note
+keeps the author's voice apart from the voices they quote, and is sized
+against its essay, so note lengths are not comparable across the two.
 
-Counted as unique conversations and essays rather than items, the total is 192:
-one Catalyst episode is published twice, eleven months apart under different titles.
+New items are added as they are published, so this README deliberately carries
+no counts. For current numbers, run `python run.py stats` (notes, words and
+thread tags per source) or `python run.py` (anything not yet written up), or
+see the front page of the [reading site](https://energy.lonelymtnlabs.com),
+which counts the notes every time it is built.
 
 ---
 
@@ -106,8 +108,8 @@ sources/
     synthesis/
       hindsight-seeds.md    cross-item threads, for later writing
       archive-caveats.md    data-quality facts about the corpus itself
-  critical-capital/     same layout, 13 notes
-  steel-for-fuel/               an essay source, 57 notes
+  critical-capital/     same layout
+  steel-for-fuel/               an essay source
     source.json         content_type: essay
     posts/
       2026-09-21-for-ai-energy-is-nothing-and-energy-is-everything-reprise/
@@ -259,10 +261,10 @@ guest's; eleven named companies and agencies erased from a single note,
 including from its most citable claim; and a date imported from a different
 episode's transcript into the very bullet flagging a dating problem.
 
-A third pass, over the 54 Steel For Fuel notes, made 195 corrections. The worst
-was a note whose answer inverted its essay's conclusion: the post argues that
-without a paradigm shift, human-level AI would probably break the energy system,
-and the note answered "probably not". Others included a definition that made its
+A third pass, over the first 54 Steel For Fuel notes, made 195 corrections. The
+worst was a note whose answer inverted its essay's conclusion: the post argues
+that without a paradigm shift, human-level AI would probably break the energy
+system, and the note answered "probably not". Others included a definition that made its
 own post incoherent, a drawback the essay listed among its reasons for
 excitement recorded as a limitation, and three true facts imported from outside
 the document.
@@ -316,7 +318,7 @@ would bite a careless reader:
   into a finding.
 - **Charts do not survive the pipeline.** It is text-only. That costs nothing
   on the podcasts and costs real content on an essay source: Steel For Fuel
-  carries 535 figures across 57 posts, half of them uncaptioned. The scraper
+  leans heavily on charts, and many of them carry no caption. The scraper
   records each figure's position and URL so the gap is visible rather than
   silent, and notes say so where an argument rests on one.
 
@@ -338,14 +340,14 @@ clean run in which every page is logged as having no transcript.
 
 **Step zero is not optional.** The network that publishes a show does not
 necessarily publish its transcripts, and the obvious sitemap can be both
-incomplete and stale. Latitude carried 2 of Critical Capital's 12 episodes and
-no transcript text at all. Crux's own sitemap listed 11 of 12, and the one it
-omitted was the newest, which is the only one a routine check is looking for.
-Both failure modes are silent. Five minutes of checking up front avoids an
-archive that quietly stops updating.
+incomplete and stale. When Critical Capital was added in September 2026,
+Latitude carried 2 of its 12 episodes and no transcript text at all. Crux's own
+sitemap listed 11 of 12, and the one it omitted was the newest, which is the
+only one a routine check is looking for. Both failure modes are silent. Five
+minutes of checking up front avoids an archive that quietly stops updating.
 
-Verified as publishing full transcripts on Latitude, and ready to add:
-`open-circuit-` (67 episodes) and `green-blueprint-` (30).
+Verified as publishing full transcripts on Latitude, and ready to add: the
+shows under `open-circuit-` and `green-blueprint-`.
 
 ---
 

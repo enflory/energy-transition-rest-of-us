@@ -78,8 +78,10 @@ adding a branch on content type anywhere else, it belongs there instead.
 ## House conventions
 
 - Use em-dashes sparingly in anything user-facing, including commit messages.
-- Any statistic about the archive should say what window it covers, and which
-  content type it counts. "125 episodes" and "125 unique conversations" are
+- Durable docs carry no archive counts at all; see "Numbers in the docs" in
+  `AGENTS.md`. Where a count does belong, in a report, a commit message or a
+  PR body, it should say what window it covers and which content type it
+  counts. "125 episodes" and "125 unique conversations" are
   different numbers here, because one episode is published twice; and note
   lengths are not comparable across content types, because essay notes are
   sized against their source.
