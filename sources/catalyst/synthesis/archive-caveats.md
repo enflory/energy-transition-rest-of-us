@@ -117,5 +117,9 @@ Tags proposed by note-writing agents and resolved deliberately:
   notes, which makes it a catch-all rather than a grouping. `public-opinion`
   plus the sector tags (`evs`, `buildings-efficiency`, `agriculture-and-land`)
   already carry the specific cases. Recorded so it is not re-proposed.
+- **`cybersecurity` — ADDED (v1.7).** As of 2026-12-07, one Catalyst podcast
+  episode (2026-12-03, on AI and grid cybersecurity) is about it throughout.
+  Attacks on the grid are a topic in their own right, and `grid-operations`,
+  `geopolitics` and `ai-applications` each cover only one side of it.
 
-Zero `proposed_threads` fields now remain in the archive.
+Zero `proposed_threads` fields now remain in the Catalyst archive.

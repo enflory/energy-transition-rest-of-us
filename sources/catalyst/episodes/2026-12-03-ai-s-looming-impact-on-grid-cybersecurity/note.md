@@ -2,8 +2,7 @@
 episode: "AI’s looming impact on grid cybersecurity"
 published: "2026-12-03"
 guest: "Jason Christopher, senior vice president of AI, cybersecurity and resilience, Energy Impact Partners (Kann's colleague)"
-threads: [grid-operations, ai-applications, data-center-power, geopolitics]
-proposed_threads: [cybersecurity]
+threads: [cybersecurity, grid-operations, ai-applications, data-center-power, geopolitics]
 source_transcript: "transcript.md"
 note_version: 1
 ---
