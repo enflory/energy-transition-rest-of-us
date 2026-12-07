@@ -51,7 +51,7 @@ keeps the author's voice apart from the voices they quote, and is sized
 against its essay, so note lengths are not comparable across the two.
 
 New items are added as they are published, so this README deliberately carries
-no counts. For current numbers, run `python run.py stats` (notes, words and
+no running totals. For current numbers, run `python run.py stats` (notes, words and
 thread tags per source) or `python run.py` (anything not yet written up), or
 see the front page of the [reading site](https://energy.lonelymtnlabs.com),
 which counts the notes every time it is built.
@@ -261,7 +261,7 @@ guest's; eleven named companies and agencies erased from a single note,
 including from its most citable claim; and a date imported from a different
 episode's transcript into the very bullet flagging a dating problem.
 
-A third pass, over the first 54 Steel For Fuel notes, made 195 corrections. The
+A third pass, over 54 Steel For Fuel notes, made 195 corrections. The
 worst was a note whose answer inverted its essay's conclusion: the post argues
 that without a paradigm shift, human-level AI would probably break the energy
 system, and the note answered "probably not". Others included a definition that made its
